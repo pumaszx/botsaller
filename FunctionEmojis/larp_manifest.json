@@ -1,0 +1,2262 @@
+{
+  "larp_Fingers_crossed": {
+    "source": "Fingers_crossed",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_Fingers_crossed.png"
+  },
+  "larp_aamarelo": {
+    "source": "aamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_aamarelo.png"
+  },
+  "larp_aazul": {
+    "source": "aazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_aazul.png"
+  },
+  "larp_abranco": {
+    "source": "abranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_abranco.png"
+  },
+  "larp_alaranja": {
+    "source": "alaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_alaranja.png"
+  },
+  "larp_alert": {
+    "source": "alert",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_alert.png"
+  },
+  "larp_announcement": {
+    "source": "announcement",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_announcement.png"
+  },
+  "larp_announcement2": {
+    "source": "announcement2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_announcement2.png"
+  },
+  "larp_apagar": {
+    "source": "apagar",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apagar.png"
+  },
+  "larp_apagaramarelo": {
+    "source": "apagaramarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apagaramarelo.png"
+  },
+  "larp_apagarazul": {
+    "source": "apagarazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apagarazul.png"
+  },
+  "larp_apagarbranco": {
+    "source": "apagarbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apagarbranco.png"
+  },
+  "larp_apagarlaranja": {
+    "source": "apagarlaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apagarlaranja.png"
+  },
+  "larp_apagarpreto": {
+    "source": "apagarpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apagarpreto.png"
+  },
+  "larp_apagarroxo": {
+    "source": "apagarroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apagarroxo.png"
+  },
+  "larp_apagarverde": {
+    "source": "apagarverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apagarverde.png"
+  },
+  "larp_apagarvermelho": {
+    "source": "apagarvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apagarvermelho.png"
+  },
+  "larp_apreto": {
+    "source": "apreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_apreto.png"
+  },
+  "larp_arma": {
+    "source": "arma",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arma.png"
+  },
+  "larp_aroxo": {
+    "source": "aroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_aroxo.png"
+  },
+  "larp_arrow": {
+    "source": "arrow",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrow.png"
+  },
+  "larp_arrow2": {
+    "source": "arrow2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrow2.png"
+  },
+  "larp_arrow3": {
+    "source": "arrow3",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrow3.png"
+  },
+  "larp_arrowamarelo": {
+    "source": "arrowamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrowamarelo.png"
+  },
+  "larp_arrowazul": {
+    "source": "arrowazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrowazul.png"
+  },
+  "larp_arrowbranco": {
+    "source": "arrowbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrowbranco.png"
+  },
+  "larp_arrowlaranja": {
+    "source": "arrowlaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrowlaranja.png"
+  },
+  "larp_arrowpreto": {
+    "source": "arrowpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrowpreto.png"
+  },
+  "larp_arrowroxo": {
+    "source": "arrowroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrowroxo.png"
+  },
+  "larp_arrowverde": {
+    "source": "arrowverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrowverde.png"
+  },
+  "larp_arrowvermelho": {
+    "source": "arrowvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_arrowvermelho.png"
+  },
+  "larp_asaasE": {
+    "source": "asaasE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_asaasE.png"
+  },
+  "larp_attach": {
+    "source": "attach",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_attach.png"
+  },
+  "larp_autamarelo": {
+    "source": "autamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_autamarelo.png"
+  },
+  "larp_autazul": {
+    "source": "autazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_autazul.png"
+  },
+  "larp_autbranco": {
+    "source": "autbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_autbranco.png"
+  },
+  "larp_autlaranja": {
+    "source": "autlaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_autlaranja.png"
+  },
+  "larp_autpreto": {
+    "source": "autpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_autpreto.png"
+  },
+  "larp_autroxo": {
+    "source": "autroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_autroxo.png"
+  },
+  "larp_autverde": {
+    "source": "autverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_autverde.png"
+  },
+  "larp_autvermelho": {
+    "source": "autvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_autvermelho.png"
+  },
+  "larp_averde": {
+    "source": "averde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_averde.png"
+  },
+  "larp_avermelho": {
+    "source": "avermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_avermelho.png"
+  },
+  "larp_back": {
+    "source": "back",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_back.png"
+  },
+  "larp_bag": {
+    "source": "bag",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_bag.png"
+  },
+  "larp_ban": {
+    "source": "ban",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ban.png"
+  },
+  "larp_banco": {
+    "source": "banco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_banco.png"
+  },
+  "larp_bancoBloqueado": {
+    "source": "bancoBloqueado",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_bancoBloqueado.png"
+  },
+  "larp_bank": {
+    "source": "bank",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_bank.png"
+  },
+  "larp_basket": {
+    "source": "basket",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_basket.png"
+  },
+  "larp_blacklist": {
+    "source": "blacklist",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_blacklist.png"
+  },
+  "larp_block": {
+    "source": "block",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_block.png"
+  },
+  "larp_blue": {
+    "source": "blue",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_blue.png"
+  },
+  "larp_boost": {
+    "source": "boost",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_boost.png"
+  },
+  "larp_bot": {
+    "source": "bot",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_bot.png"
+  },
+  "larp_bradescoE": {
+    "source": "bradescoE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_bradescoE.png"
+  },
+  "larp_bulb": {
+    "source": "bulb",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_bulb.png"
+  },
+  "larp_c6E": {
+    "source": "c6E",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_c6E.png"
+  },
+  "larp_cadeado": {
+    "source": "cadeado",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cadeado.png"
+  },
+  "larp_caixa": {
+    "source": "caixa",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_caixa.png"
+  },
+  "larp_caixa_presente": {
+    "source": "caixa_presente",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_caixa_presente.png"
+  },
+  "larp_calendar": {
+    "source": "calendar",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_calendar.png"
+  },
+  "larp_canal": {
+    "source": "canal",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_canal.png"
+  },
+  "larp_canalText": {
+    "source": "canalText",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_canalText.png"
+  },
+  "larp_card": {
+    "source": "card",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_card.png"
+  },
+  "larp_cardbox": {
+    "source": "cardbox",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cardbox.png"
+  },
+  "larp_cargo": {
+    "source": "cargo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cargo.png"
+  },
+  "larp_carregarAnimado": {
+    "source": "carregarAnimado",
+    "extension": ".gif",
+    "file": "FunctionEmojis/larp/larp_carregarAnimado.gif"
+  },
+  "larp_carrinho": {
+    "source": "carrinho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinho.png"
+  },
+  "larp_carrinhoCancelado": {
+    "source": "carrinhoCancelado",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinhoCancelado.png"
+  },
+  "larp_carrinhoamarelo": {
+    "source": "carrinhoamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinhoamarelo.png"
+  },
+  "larp_carrinhoazul": {
+    "source": "carrinhoazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinhoazul.png"
+  },
+  "larp_carrinhobranco": {
+    "source": "carrinhobranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinhobranco.png"
+  },
+  "larp_carrinholaranja": {
+    "source": "carrinholaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinholaranja.png"
+  },
+  "larp_carrinhopreto": {
+    "source": "carrinhopreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinhopreto.png"
+  },
+  "larp_carrinhoroxo": {
+    "source": "carrinhoroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinhoroxo.png"
+  },
+  "larp_carrinhoverde": {
+    "source": "carrinhoverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinhoverde.png"
+  },
+  "larp_carrinhovermelho": {
+    "source": "carrinhovermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carrinhovermelho.png"
+  },
+  "larp_cart": {
+    "source": "cart",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cart.png"
+  },
+  "larp_carteira": {
+    "source": "carteira",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carteira.png"
+  },
+  "larp_carteiraamarelo": {
+    "source": "carteiraamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carteiraamarelo.png"
+  },
+  "larp_carteiraazul": {
+    "source": "carteiraazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carteiraazul.png"
+  },
+  "larp_carteirabranco": {
+    "source": "carteirabranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carteirabranco.png"
+  },
+  "larp_carteiralaranja": {
+    "source": "carteiralaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carteiralaranja.png"
+  },
+  "larp_carteirapreto": {
+    "source": "carteirapreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carteirapreto.png"
+  },
+  "larp_carteiraroxo": {
+    "source": "carteiraroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carteiraroxo.png"
+  },
+  "larp_carteiraverde": {
+    "source": "carteiraverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carteiraverde.png"
+  },
+  "larp_carteiravermelho": {
+    "source": "carteiravermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_carteiravermelho.png"
+  },
+  "larp_casa": {
+    "source": "casa",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_casa.png"
+  },
+  "larp_cast": {
+    "source": "cast",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cast.png"
+  },
+  "larp_chart": {
+    "source": "chart",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_chart.png"
+  },
+  "larp_check": {
+    "source": "check",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_check.png"
+  },
+  "larp_checkamarelo": {
+    "source": "checkamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_checkamarelo.png"
+  },
+  "larp_checkazul": {
+    "source": "checkazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_checkazul.png"
+  },
+  "larp_checkbranco": {
+    "source": "checkbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_checkbranco.png"
+  },
+  "larp_checklaranja": {
+    "source": "checklaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_checklaranja.png"
+  },
+  "larp_checkpreto": {
+    "source": "checkpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_checkpreto.png"
+  },
+  "larp_checkroxo": {
+    "source": "checkroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_checkroxo.png"
+  },
+  "larp_checkverde": {
+    "source": "checkverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_checkverde.png"
+  },
+  "larp_checkvermelho": {
+    "source": "checkvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_checkvermelho.png"
+  },
+  "larp_chevron": {
+    "source": "chevron",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_chevron.png"
+  },
+  "larp_chevron_arrow": {
+    "source": "chevron_arrow",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_chevron_arrow.png"
+  },
+  "larp_clock": {
+    "source": "clock",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_clock.png"
+  },
+  "larp_clockamarelo": {
+    "source": "clockamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_clockamarelo.png"
+  },
+  "larp_clockazul": {
+    "source": "clockazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_clockazul.png"
+  },
+  "larp_clockbranco": {
+    "source": "clockbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_clockbranco.png"
+  },
+  "larp_clocklaranja": {
+    "source": "clocklaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_clocklaranja.png"
+  },
+  "larp_clockpreto": {
+    "source": "clockpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_clockpreto.png"
+  },
+  "larp_clockroxo": {
+    "source": "clockroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_clockroxo.png"
+  },
+  "larp_clockverde": {
+    "source": "clockverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_clockverde.png"
+  },
+  "larp_clockvermelho": {
+    "source": "clockvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_clockvermelho.png"
+  },
+  "larp_cloud": {
+    "source": "cloud",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cloud.png"
+  },
+  "larp_coin": {
+    "source": "coin",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_coin.png"
+  },
+  "larp_colors": {
+    "source": "colors",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_colors.png"
+  },
+  "larp_commands": {
+    "source": "commands",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_commands.png"
+  },
+  "larp_config": {
+    "source": "config",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_config.png"
+  },
+  "larp_config2": {
+    "source": "config2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_config2.png"
+  },
+  "larp_config3": {
+    "source": "config3",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_config3.png"
+  },
+  "larp_controller": {
+    "source": "controller",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_controller.png"
+  },
+  "larp_copypastamarelo": {
+    "source": "copypastamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_copypastamarelo.png"
+  },
+  "larp_copypastazul": {
+    "source": "copypastazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_copypastazul.png"
+  },
+  "larp_copypastbranco": {
+    "source": "copypastbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_copypastbranco.png"
+  },
+  "larp_copypastlaranja": {
+    "source": "copypastlaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_copypastlaranja.png"
+  },
+  "larp_copypastpreto": {
+    "source": "copypastpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_copypastpreto.png"
+  },
+  "larp_copypastroxo": {
+    "source": "copypastroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_copypastroxo.png"
+  },
+  "larp_copypastverde": {
+    "source": "copypastverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_copypastverde.png"
+  },
+  "larp_copypastvermelho": {
+    "source": "copypastvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_copypastvermelho.png"
+  },
+  "larp_correct": {
+    "source": "correct",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_correct.png"
+  },
+  "larp_coupon": {
+    "source": "coupon",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_coupon.png"
+  },
+  "larp_cupom": {
+    "source": "cupom",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cupom.png"
+  },
+  "larp_cupomamarelo": {
+    "source": "cupomamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cupomamarelo.png"
+  },
+  "larp_cupomazul": {
+    "source": "cupomazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cupomazul.png"
+  },
+  "larp_cupombranco": {
+    "source": "cupombranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cupombranco.png"
+  },
+  "larp_cupomlaranja": {
+    "source": "cupomlaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cupomlaranja.png"
+  },
+  "larp_cupompreto": {
+    "source": "cupompreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cupompreto.png"
+  },
+  "larp_cupomroxo": {
+    "source": "cupomroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cupomroxo.png"
+  },
+  "larp_cupomverde": {
+    "source": "cupomverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cupomverde.png"
+  },
+  "larp_cupomvermelho": {
+    "source": "cupomvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_cupomvermelho.png"
+  },
+  "larp_db": {
+    "source": "db",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_db.png"
+  },
+  "larp_delete": {
+    "source": "delete",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_delete.png"
+  },
+  "larp_desligado": {
+    "source": "desligado",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_desligado.png"
+  },
+  "larp_deslike": {
+    "source": "deslike",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_deslike.png"
+  },
+  "larp_dev": {
+    "source": "dev",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_dev.png"
+  },
+  "larp_diamond": {
+    "source": "diamond",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_diamond.png"
+  },
+  "larp_dir": {
+    "source": "dir",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_dir.png"
+  },
+  "larp_diretorio": {
+    "source": "diretorio",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_diretorio.png"
+  },
+  "larp_dnd": {
+    "source": "dnd",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_dnd.png"
+  },
+  "larp_dollar": {
+    "source": "dollar",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_dollar.png"
+  },
+  "larp_donation": {
+    "source": "donation",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_donation.png"
+  },
+  "larp_donation2": {
+    "source": "donation2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_donation2.png"
+  },
+  "larp_double_check": {
+    "source": "double_check",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_double_check.png"
+  },
+  "larp_double_speech": {
+    "source": "double_speech",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_double_speech.png"
+  },
+  "larp_draculaura": {
+    "source": "draculaura",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_draculaura.png"
+  },
+  "larp_duvida": {
+    "source": "duvida",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_duvida.png"
+  },
+  "larp_early_developer": {
+    "source": "early_developer",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_early_developer.png"
+  },
+  "larp_ease": {
+    "source": "ease",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ease.png"
+  },
+  "larp_edit": {
+    "source": "edit",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_edit.png"
+  },
+  "larp_editar": {
+    "source": "editar",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_editar.png"
+  },
+  "larp_editaramarelo": {
+    "source": "editaramarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_editaramarelo.png"
+  },
+  "larp_editarazul": {
+    "source": "editarazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_editarazul.png"
+  },
+  "larp_editarbranco": {
+    "source": "editarbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_editarbranco.png"
+  },
+  "larp_editarlaranja": {
+    "source": "editarlaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_editarlaranja.png"
+  },
+  "larp_editarpreto": {
+    "source": "editarpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_editarpreto.png"
+  },
+  "larp_editarroxo": {
+    "source": "editarroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_editarroxo.png"
+  },
+  "larp_editarverde": {
+    "source": "editarverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_editarverde.png"
+  },
+  "larp_editarvermelho": {
+    "source": "editarvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_editarvermelho.png"
+  },
+  "larp_efi_bank": {
+    "source": "efi_bank",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_efi_bank.png"
+  },
+  "larp_efibankE": {
+    "source": "efibankE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_efibankE.png"
+  },
+  "larp_embed": {
+    "source": "embed",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_embed.png"
+  },
+  "larp_embedE": {
+    "source": "embedE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_embedE.png"
+  },
+  "larp_emilia": {
+    "source": "emilia",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_emilia.png"
+  },
+  "larp_enamarelo": {
+    "source": "enamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_enamarelo.png"
+  },
+  "larp_enazul": {
+    "source": "enazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_enazul.png"
+  },
+  "larp_enbranco": {
+    "source": "enbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_enbranco.png"
+  },
+  "larp_enlaranja": {
+    "source": "enlaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_enlaranja.png"
+  },
+  "larp_enpreto": {
+    "source": "enpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_enpreto.png"
+  },
+  "larp_enroxo": {
+    "source": "enroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_enroxo.png"
+  },
+  "larp_entrega0": {
+    "source": "entrega0",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_entrega0.png"
+  },
+  "larp_entrega1": {
+    "source": "entrega1",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_entrega1.png"
+  },
+  "larp_entrega2": {
+    "source": "entrega2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_entrega2.png"
+  },
+  "larp_entrega3": {
+    "source": "entrega3",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_entrega3.png"
+  },
+  "larp_entrega4": {
+    "source": "entrega4",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_entrega4.png"
+  },
+  "larp_entrega5": {
+    "source": "entrega5",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_entrega5.png"
+  },
+  "larp_entrega6": {
+    "source": "entrega6",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_entrega6.png"
+  },
+  "larp_enverde": {
+    "source": "enverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_enverde.png"
+  },
+  "larp_envermelho": {
+    "source": "envermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_envermelho.png"
+  },
+  "larp_ethical": {
+    "source": "ethical",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ethical.png"
+  },
+  "larp_extensao": {
+    "source": "extensao",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_extensao.png"
+  },
+  "larp_fantasma": {
+    "source": "fantasma",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_fantasma.png"
+  },
+  "larp_fields": {
+    "source": "fields",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_fields.png"
+  },
+  "larp_fire": {
+    "source": "fire",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_fire.png"
+  },
+  "larp_flag": {
+    "source": "flag",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_flag.png"
+  },
+  "larp_folder": {
+    "source": "folder",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_folder.png"
+  },
+  "larp_forbidden": {
+    "source": "forbidden",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_forbidden.png"
+  },
+  "larp_foto": {
+    "source": "foto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_foto.png"
+  },
+  "larp_gaamarelo": {
+    "source": "gaamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gaamarelo.png"
+  },
+  "larp_gaazul": {
+    "source": "gaazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gaazul.png"
+  },
+  "larp_gabranco": {
+    "source": "gabranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gabranco.png"
+  },
+  "larp_galaranja": {
+    "source": "galaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_galaranja.png"
+  },
+  "larp_gapreto": {
+    "source": "gapreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gapreto.png"
+  },
+  "larp_garoxo": {
+    "source": "garoxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_garoxo.png"
+  },
+  "larp_gaverde": {
+    "source": "gaverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gaverde.png"
+  },
+  "larp_gavermelho": {
+    "source": "gavermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gavermelho.png"
+  },
+  "larp_ghost": {
+    "source": "ghost",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ghost.png"
+  },
+  "larp_gift": {
+    "source": "gift",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gift.png"
+  },
+  "larp_gift2": {
+    "source": "gift2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gift2.png"
+  },
+  "larp_git": {
+    "source": "git",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_git.png"
+  },
+  "larp_github": {
+    "source": "github",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_github.png"
+  },
+  "larp_giveaway": {
+    "source": "giveaway",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_giveaway.png"
+  },
+  "larp_gold": {
+    "source": "gold",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gold.png"
+  },
+  "larp_gray": {
+    "source": "gray",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_gray.png"
+  },
+  "larp_green": {
+    "source": "green",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_green.png"
+  },
+  "larp_group": {
+    "source": "group",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_group.png"
+  },
+  "larp_hammer": {
+    "source": "hammer",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_hammer.png"
+  },
+  "larp_headset": {
+    "source": "headset",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_headset.png"
+  },
+  "larp_headset_muted": {
+    "source": "headset_muted",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_headset_muted.png"
+  },
+  "larp_heart": {
+    "source": "heart",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_heart.png"
+  },
+  "larp_heart2": {
+    "source": "heart2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_heart2.png"
+  },
+  "larp_home": {
+    "source": "home",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_home.png"
+  },
+  "larp_hrench2": {
+    "source": "hrench2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_hrench2.png"
+  },
+  "larp_ia": {
+    "source": "ia",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ia.png"
+  },
+  "larp_idle": {
+    "source": "idle",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_idle.png"
+  },
+  "larp_image": {
+    "source": "image",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_image.png"
+  },
+  "larp_import1": {
+    "source": "import1",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_import1.png"
+  },
+  "larp_infinity": {
+    "source": "infinity",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_infinity.png"
+  },
+  "larp_information": {
+    "source": "information",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_information.png"
+  },
+  "larp_inter": {
+    "source": "inter",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_inter.png"
+  },
+  "larp_interE": {
+    "source": "interE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_interE.png"
+  },
+  "larp_interrogation": {
+    "source": "interrogation",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_interrogation.png"
+  },
+  "larp_itauE": {
+    "source": "itauE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_itauE.png"
+  },
+  "larp_javascript": {
+    "source": "javascript",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_javascript.png"
+  },
+  "larp_key": {
+    "source": "key",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_key.png"
+  },
+  "larp_kick": {
+    "source": "kick",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_kick.png"
+  },
+  "larp_king": {
+    "source": "king",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_king.png"
+  },
+  "larp_konata": {
+    "source": "konata",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_konata.png"
+  },
+  "larp_leaf": {
+    "source": "leaf",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_leaf.png"
+  },
+  "larp_less18": {
+    "source": "less18",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_less18.png"
+  },
+  "larp_ligado": {
+    "source": "ligado",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ligado.png"
+  },
+  "larp_light": {
+    "source": "light",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_light.png"
+  },
+  "larp_light_on": {
+    "source": "light_on",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_light_on.png"
+  },
+  "larp_like": {
+    "source": "like",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_like.png"
+  },
+  "larp_link": {
+    "source": "link",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_link.png"
+  },
+  "larp_listening_music": {
+    "source": "listening_music",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_listening_music.png"
+  },
+  "larp_litecoin": {
+    "source": "litecoin",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_litecoin.png"
+  },
+  "larp_livepixE": {
+    "source": "livepixE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_livepixE.png"
+  },
+  "larp_loading": {
+    "source": "loading",
+    "extension": ".gif",
+    "file": "FunctionEmojis/larp/larp_loading.gif"
+  },
+  "larp_location": {
+    "source": "location",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_location.png"
+  },
+  "larp_lock": {
+    "source": "lock",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_lock.png"
+  },
+  "larp_lupa": {
+    "source": "lupa",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_lupa.png"
+  },
+  "larp_mail2": {
+    "source": "mail2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mail2.png"
+  },
+  "larp_mais2": {
+    "source": "mais2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mais2.png"
+  },
+  "larp_maisamarelo": {
+    "source": "maisamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_maisamarelo.png"
+  },
+  "larp_maisazul": {
+    "source": "maisazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_maisazul.png"
+  },
+  "larp_maisbranco": {
+    "source": "maisbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_maisbranco.png"
+  },
+  "larp_maislaranja": {
+    "source": "maislaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_maislaranja.png"
+  },
+  "larp_maispreto": {
+    "source": "maispreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_maispreto.png"
+  },
+  "larp_maisroxo": {
+    "source": "maisroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_maisroxo.png"
+  },
+  "larp_maisverde": {
+    "source": "maisverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_maisverde.png"
+  },
+  "larp_maisvermelho": {
+    "source": "maisvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_maisvermelho.png"
+  },
+  "larp_member": {
+    "source": "member",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_member.png"
+  },
+  "larp_members": {
+    "source": "members",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_members.png"
+  },
+  "larp_men": {
+    "source": "men",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_men.png"
+  },
+  "larp_menos2": {
+    "source": "menos2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_menos2.png"
+  },
+  "larp_menosamarelo": {
+    "source": "menosamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_menosamarelo.png"
+  },
+  "larp_menosazul": {
+    "source": "menosazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_menosazul.png"
+  },
+  "larp_menosbranco": {
+    "source": "menosbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_menosbranco.png"
+  },
+  "larp_menoslaranja": {
+    "source": "menoslaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_menoslaranja.png"
+  },
+  "larp_menospreto": {
+    "source": "menospreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_menospreto.png"
+  },
+  "larp_menosroxo": {
+    "source": "menosroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_menosroxo.png"
+  },
+  "larp_menosverde": {
+    "source": "menosverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_menosverde.png"
+  },
+  "larp_menosvermelho": {
+    "source": "menosvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_menosvermelho.png"
+  },
+  "larp_mensagem": {
+    "source": "mensagem",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mensagem.png"
+  },
+  "larp_mercado_pago": {
+    "source": "mercado_pago",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mercado_pago.png"
+  },
+  "larp_mercadopagoE": {
+    "source": "mercadopagoE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mercadopagoE.png"
+  },
+  "larp_meru": {
+    "source": "meru",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_meru.png"
+  },
+  "larp_message": {
+    "source": "message",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_message.png"
+  },
+  "larp_microphone": {
+    "source": "microphone",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_microphone.png"
+  },
+  "larp_microphone_muted": {
+    "source": "microphone_muted",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_microphone_muted.png"
+  },
+  "larp_miku": {
+    "source": "miku",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_miku.png"
+  },
+  "larp_minus": {
+    "source": "minus",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_minus.png"
+  },
+  "larp_mnsgamarelo": {
+    "source": "mnsgamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mnsgamarelo.png"
+  },
+  "larp_mnsgazul": {
+    "source": "mnsgazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mnsgazul.png"
+  },
+  "larp_mnsgbranco": {
+    "source": "mnsgbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mnsgbranco.png"
+  },
+  "larp_mnsglaranja": {
+    "source": "mnsglaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mnsglaranja.png"
+  },
+  "larp_mnsgpreto": {
+    "source": "mnsgpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mnsgpreto.png"
+  },
+  "larp_mnsgroxo": {
+    "source": "mnsgroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mnsgroxo.png"
+  },
+  "larp_mnsgverde": {
+    "source": "mnsgverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mnsgverde.png"
+  },
+  "larp_mnsgvermelho": {
+    "source": "mnsgvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mnsgvermelho.png"
+  },
+  "larp_mobile": {
+    "source": "mobile",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mobile.png"
+  },
+  "larp_moon": {
+    "source": "moon",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_moon.png"
+  },
+  "larp_more18": {
+    "source": "more18",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_more18.png"
+  },
+  "larp_music": {
+    "source": "music",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_music.png"
+  },
+  "larp_mute": {
+    "source": "mute",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_mute.png"
+  },
+  "larp_m_o_oi": {
+    "source": "mÆo_oi",
+    "extension": ".gif",
+    "file": "FunctionEmojis/larp/larp_m_o_oi.gif"
+  },
+  "larp_negativo": {
+    "source": "negativo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_negativo.png"
+  },
+  "larp_negativoamarelo": {
+    "source": "negativoamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_negativoamarelo.png"
+  },
+  "larp_negativoazul": {
+    "source": "negativoazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_negativoazul.png"
+  },
+  "larp_negativobranco": {
+    "source": "negativobranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_negativobranco.png"
+  },
+  "larp_negativolaranja": {
+    "source": "negativolaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_negativolaranja.png"
+  },
+  "larp_negativopreto": {
+    "source": "negativopreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_negativopreto.png"
+  },
+  "larp_negativoroxo": {
+    "source": "negativoroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_negativoroxo.png"
+  },
+  "larp_negativoverde": {
+    "source": "negativoverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_negativoverde.png"
+  },
+  "larp_negativovermelho": {
+    "source": "negativovermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_negativovermelho.png"
+  },
+  "larp_nick": {
+    "source": "nick",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_nick.png"
+  },
+  "larp_nubank": {
+    "source": "nubank",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_nubank.png"
+  },
+  "larp_off": {
+    "source": "off",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_off.png"
+  },
+  "larp_omaamarelo": {
+    "source": "omaamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_omaamarelo.png"
+  },
+  "larp_omaazul": {
+    "source": "omaazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_omaazul.png"
+  },
+  "larp_omabranco": {
+    "source": "omabranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_omabranco.png"
+  },
+  "larp_omalaranja": {
+    "source": "omalaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_omalaranja.png"
+  },
+  "larp_omapreto": {
+    "source": "omapreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_omapreto.png"
+  },
+  "larp_omaroxo": {
+    "source": "omaroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_omaroxo.png"
+  },
+  "larp_omaverde": {
+    "source": "omaverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_omaverde.png"
+  },
+  "larp_omavermelho": {
+    "source": "omavermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_omavermelho.png"
+  },
+  "larp_on": {
+    "source": "on",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_on.png"
+  },
+  "larp_online": {
+    "source": "online",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_online.png"
+  },
+  "larp_pagbank": {
+    "source": "pagbank",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_pagbank.png"
+  },
+  "larp_pagbankE": {
+    "source": "pagbankE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_pagbankE.png"
+  },
+  "larp_paint": {
+    "source": "paint",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_paint.png"
+  },
+  "larp_parte_1": {
+    "source": "parte_1",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_parte_1.png"
+  },
+  "larp_parte_2": {
+    "source": "parte_2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_parte_2.png"
+  },
+  "larp_parte_3": {
+    "source": "parte_3",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_parte_3.png"
+  },
+  "larp_parte_4": {
+    "source": "parte_4",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_parte_4.png"
+  },
+  "larp_partner": {
+    "source": "partner",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_partner.png"
+  },
+  "larp_pause": {
+    "source": "pause",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_pause.png"
+  },
+  "larp_pedidoEntregue": {
+    "source": "pedidoEntregue",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_pedidoEntregue.png"
+  },
+  "larp_pedidoRealizado": {
+    "source": "pedidoRealizado",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_pedidoRealizado.png"
+  },
+  "larp_pedidoSolicitado": {
+    "source": "pedidoSolicitado",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_pedidoSolicitado.png"
+  },
+  "larp_personalizarE": {
+    "source": "personalizarE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_personalizarE.png"
+  },
+  "larp_phonecall": {
+    "source": "phonecall",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_phonecall.png"
+  },
+  "larp_php": {
+    "source": "php",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_php.png"
+  },
+  "larp_picpay": {
+    "source": "picpay",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_picpay.png"
+  },
+  "larp_picpayE": {
+    "source": "picpayE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_picpayE.png"
+  },
+  "larp_pin": {
+    "source": "pin",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_pin.png"
+  },
+  "larp_pix": {
+    "source": "pix",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_pix.png"
+  },
+  "larp_planet": {
+    "source": "planet",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_planet.png"
+  },
+  "larp_play": {
+    "source": "play",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_play.png"
+  },
+  "larp_plus": {
+    "source": "plus",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_plus.png"
+  },
+  "larp_positivo": {
+    "source": "positivo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_positivo.png"
+  },
+  "larp_power": {
+    "source": "power",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_power.png"
+  },
+  "larp_preview": {
+    "source": "preview",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_preview.png"
+  },
+  "larp_procurar": {
+    "source": "procurar",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_procurar.png"
+  },
+  "larp_produtoEntregue": {
+    "source": "produtoEntregue",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_produtoEntregue.png"
+  },
+  "larp_prompt": {
+    "source": "prompt",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_prompt.png"
+  },
+  "larp_pushin_pay": {
+    "source": "pushin_pay",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_pushin_pay.png"
+  },
+  "larp_python": {
+    "source": "python",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_python.png"
+  },
+  "larp_question": {
+    "source": "question",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_question.png"
+  },
+  "larp_raioamarelo": {
+    "source": "raioamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_raioamarelo.png"
+  },
+  "larp_raioazul": {
+    "source": "raioazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_raioazul.png"
+  },
+  "larp_raiobranco": {
+    "source": "raiobranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_raiobranco.png"
+  },
+  "larp_raiolaranja": {
+    "source": "raiolaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_raiolaranja.png"
+  },
+  "larp_raiopreto": {
+    "source": "raiopreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_raiopreto.png"
+  },
+  "larp_raioroxo": {
+    "source": "raioroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_raioroxo.png"
+  },
+  "larp_raioverde": {
+    "source": "raioverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_raioverde.png"
+  },
+  "larp_raiovermelho": {
+    "source": "raiovermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_raiovermelho.png"
+  },
+  "larp_reaction": {
+    "source": "reaction",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_reaction.png"
+  },
+  "larp_reaction_add": {
+    "source": "reaction_add",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_reaction_add.png"
+  },
+  "larp_receipt": {
+    "source": "receipt",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_receipt.png"
+  },
+  "larp_recibo": {
+    "source": "recibo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_recibo.png"
+  },
+  "larp_red": {
+    "source": "red",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_red.png"
+  },
+  "larp_relations": {
+    "source": "relations",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_relations.png"
+  },
+  "larp_reload": {
+    "source": "reload",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_reload.png"
+  },
+  "larp_rendimentos": {
+    "source": "rendimentos",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_rendimentos.png"
+  },
+  "larp_robot": {
+    "source": "robot",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_robot.png"
+  },
+  "larp_rocket": {
+    "source": "rocket",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_rocket.png"
+  },
+  "larp_role": {
+    "source": "role",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_role.png"
+  },
+  "larp_rotas": {
+    "source": "rotas",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_rotas.png"
+  },
+  "larp_route": {
+    "source": "route",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_route.png"
+  },
+  "larp_safety": {
+    "source": "safety",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_safety.png"
+  },
+  "larp_santanderE": {
+    "source": "santanderE",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_santanderE.png"
+  },
+  "larp_save": {
+    "source": "save",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_save.png"
+  },
+  "larp_science": {
+    "source": "science",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_science.png"
+  },
+  "larp_search": {
+    "source": "search",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_search.png"
+  },
+  "larp_settings": {
+    "source": "settings",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_settings.png"
+  },
+  "larp_settings2": {
+    "source": "settings2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_settings2.png"
+  },
+  "larp_shield": {
+    "source": "shield",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_shield.png"
+  },
+  "larp_shield_star": {
+    "source": "shield_star",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_shield_star.png"
+  },
+  "larp_sino": {
+    "source": "sino",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_sino.png"
+  },
+  "larp_slash": {
+    "source": "slash",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_slash.png"
+  },
+  "larp_solar_system": {
+    "source": "solar_system",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_solar_system.png"
+  },
+  "larp_sound": {
+    "source": "sound",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_sound.png"
+  },
+  "larp_sparkles": {
+    "source": "sparkles",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_sparkles.png"
+  },
+  "larp_speech": {
+    "source": "speech",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_speech.png"
+  },
+  "larp_speech2": {
+    "source": "speech2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_speech2.png"
+  },
+  "larp_speech3": {
+    "source": "speech3",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_speech3.png"
+  },
+  "larp_staff": {
+    "source": "staff",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_staff.png"
+  },
+  "larp_star": {
+    "source": "star",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_star.png"
+  },
+  "larp_store": {
+    "source": "store",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_store.png"
+  },
+  "larp_streaming": {
+    "source": "streaming",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_streaming.png"
+  },
+  "larp_stripe": {
+    "source": "stripe",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_stripe.png"
+  },
+  "larp_student": {
+    "source": "student",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_student.png"
+  },
+  "larp_sword": {
+    "source": "sword",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_sword.png"
+  },
+  "larp_swords": {
+    "source": "swords",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_swords.png"
+  },
+  "larp_tchau": {
+    "source": "tchau",
+    "extension": ".gif",
+    "file": "FunctionEmojis/larp/larp_tchau.gif"
+  },
+  "larp_telegram": {
+    "source": "telegram",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_telegram.png"
+  },
+  "larp_temperatura": {
+    "source": "temperatura",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_temperatura.png"
+  },
+  "larp_termos": {
+    "source": "termos",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_termos.png"
+  },
+  "larp_text": {
+    "source": "text",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_text.png"
+  },
+  "larp_textc": {
+    "source": "textc",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_textc.png"
+  },
+  "larp_thunder": {
+    "source": "thunder",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_thunder.png"
+  },
+  "larp_ticamarelo": {
+    "source": "ticamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ticamarelo.png"
+  },
+  "larp_ticazul": {
+    "source": "ticazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ticazul.png"
+  },
+  "larp_ticbranco": {
+    "source": "ticbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ticbranco.png"
+  },
+  "larp_ticket": {
+    "source": "ticket",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ticket.png"
+  },
+  "larp_ticlaranja": {
+    "source": "ticlaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ticlaranja.png"
+  },
+  "larp_ticpreto": {
+    "source": "ticpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ticpreto.png"
+  },
+  "larp_ticroxo": {
+    "source": "ticroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ticroxo.png"
+  },
+  "larp_ticverde": {
+    "source": "ticverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ticverde.png"
+  },
+  "larp_ticvermelho": {
+    "source": "ticvermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_ticvermelho.png"
+  },
+  "larp_time": {
+    "source": "time",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_time.png"
+  },
+  "larp_tools": {
+    "source": "tools",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_tools.png"
+  },
+  "larp_treamarelo": {
+    "source": "treamarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_treamarelo.png"
+  },
+  "larp_treazul": {
+    "source": "treazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_treazul.png"
+  },
+  "larp_trebranco": {
+    "source": "trebranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_trebranco.png"
+  },
+  "larp_trelaranja": {
+    "source": "trelaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_trelaranja.png"
+  },
+  "larp_trepreto": {
+    "source": "trepreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_trepreto.png"
+  },
+  "larp_treroxo": {
+    "source": "treroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_treroxo.png"
+  },
+  "larp_treverde": {
+    "source": "treverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_treverde.png"
+  },
+  "larp_trevermelho": {
+    "source": "trevermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_trevermelho.png"
+  },
+  "larp_trofeu": {
+    "source": "trofeu",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_trofeu.png"
+  },
+  "larp_trophy": {
+    "source": "trophy",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_trophy.png"
+  },
+  "larp_truck": {
+    "source": "truck",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_truck.png"
+  },
+  "larp_typescript": {
+    "source": "typescript",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_typescript.png"
+  },
+  "larp_typescript2": {
+    "source": "typescript2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_typescript2.png"
+  },
+  "larp_unlock": {
+    "source": "unlock",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_unlock.png"
+  },
+  "larp_user": {
+    "source": "user",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_user.png"
+  },
+  "larp_useramarelo": {
+    "source": "useramarelo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_useramarelo.png"
+  },
+  "larp_userazul": {
+    "source": "userazul",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_userazul.png"
+  },
+  "larp_userbranco": {
+    "source": "userbranco",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_userbranco.png"
+  },
+  "larp_userlaranja": {
+    "source": "userlaranja",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_userlaranja.png"
+  },
+  "larp_userpreto": {
+    "source": "userpreto",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_userpreto.png"
+  },
+  "larp_userroxo": {
+    "source": "userroxo",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_userroxo.png"
+  },
+  "larp_users": {
+    "source": "users",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_users.png"
+  },
+  "larp_userverde": {
+    "source": "userverde",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_userverde.png"
+  },
+  "larp_uservermelho": {
+    "source": "uservermelho",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_uservermelho.png"
+  },
+  "larp_verified": {
+    "source": "verified",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_verified.png"
+  },
+  "larp_visible": {
+    "source": "visible",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_visible.png"
+  },
+  "larp_voice": {
+    "source": "voice",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_voice.png"
+  },
+  "larp_voice_lock": {
+    "source": "voice_lock",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_voice_lock.png"
+  },
+  "larp_voltar": {
+    "source": "voltar",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_voltar.png"
+  },
+  "larp_vscode": {
+    "source": "vscode",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_vscode.png"
+  },
+  "larp_wallet": {
+    "source": "wallet",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_wallet.png"
+  },
+  "larp_wand": {
+    "source": "wand",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_wand.png"
+  },
+  "larp_warn": {
+    "source": "warn",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_warn.png"
+  },
+  "larp_web": {
+    "source": "web",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_web.png"
+  },
+  "larp_webhook": {
+    "source": "webhook",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_webhook.png"
+  },
+  "larp_website": {
+    "source": "website",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_website.png"
+  },
+  "larp_whatsapp": {
+    "source": "whatsapp",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_whatsapp.png"
+  },
+  "larp_wifi": {
+    "source": "wifi",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_wifi.png"
+  },
+  "larp_wifi2": {
+    "source": "wifi2",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_wifi2.png"
+  },
+  "larp_women": {
+    "source": "women",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_women.png"
+  },
+  "larp_wrong": {
+    "source": "wrong",
+    "extension": ".png",
+    "file": "FunctionEmojis/larp/larp_wrong.png"
+  }
+}

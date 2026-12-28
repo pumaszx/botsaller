@@ -1,0 +1,13 @@
+{
+  "apiKey": "",
+  "modoSaque": "AUTOMATICO",
+  "chaveSaque": { "tipo": "", "valor": "" },
+  "taxaEntrada": {
+    "fixo": 0.30,
+    "percentual": 0
+  },
+  "taxaSaida": {
+    "fixo": 0.50,
+    "percentual": 0
+  }
+}

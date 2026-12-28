@@ -1,0 +1,25 @@
+{
+    "config": {
+        "status": false,
+        "valores": {
+            "robux": "32",
+            "gamepass": "42"
+        },
+        "statusGamepass": false,
+        "canais": {
+            "iniciadas": "",
+            "canceladas": "",
+            "aprovadas": "",
+            "publicas": "",
+            "categoriaCarrinhos": "",
+            "logRobux": "",
+            "gamepass": ""
+        },
+        "limites": {
+            "robux": "20000",
+            "gamepass": "20000",
+            "minimoRobux": "100",
+            "minimoGamepass": "100"
+        }
+    }
+}

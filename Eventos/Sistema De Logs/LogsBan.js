@@ -1,0 +1,21 @@
+const { configuracao } = require("../../DataBaseJson");
+const { res } = require("../../res");
+
+module.exports = {
+    name: 'guildBanAdd',
+    run: async (ban, client) => {
+        const logChannelId = configuracao.get(`ConfigChannels.logsban`);
+        const logChannel = client.channels.cache.get(logChannelId);
+        if (!logChannel) return;
+
+        let reason = ban.reason || 'Motivo nao informado';
+
+        const containerContent = res.main(
+            { type: 10, content: `**Usuario Banido**` },
+            { type: 14 },
+            { type: 10, content: `> **Usuario:** ${ban.user.tag}\n> **ID:** \`${ban.user.id}\`\n> **Motivo:** ${reason}` }
+        ).with({});
+
+        logChannel.send(containerContent);
+    }
+};

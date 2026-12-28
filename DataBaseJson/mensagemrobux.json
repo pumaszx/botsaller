@@ -1,0 +1,21 @@
+{
+    "mensagemPadrao": {
+        "titulo": "Area de pedidos | Bot Robux",
+        "descricao": "Ola! Seja bem-vindo(a) ao **Painel Oficial de Compras** do **Bot Robux**, onde voce pode adquirir **Robux** e **Gamepasses** com seguranca, agilidade e atendimento profissional.",
+        "orientacoes": [
+            "Revise todas as informacoes antes de abrir um ticket.",
+            "Certifique-se de estar com os dados corretos de sua conta.",
+            "Para **Gamepasses**: desative precos regionais antes da compra.",
+            "Compras feitas com valores regionais incorretos **nao possuem reembolso**."
+        ],
+        "rodape": "Escolha uma opcao para solicitar o seu pedido"
+    },
+    "configCarrinho": {
+        "termosConfig": {
+            "campo1": "**Termos Gerais**\n\n* Nao nos responsabilizamos por erros, atrasos ou perdas decorrentes de informacoes incorretas ou incompletas **fornecidas pelo cliente.** \n* Todos os pagamentos devem ser realizados **integralmente e antecipadamente**, antes do inicio de qualquer **processo de entrega.** \n* Apos a confirmacao do pagamento o pedido sera automaticamente inserido na fila de entrega. \n* Qualquer tentativa de chargeback, estorno indevido ou fraude resultara em **banimento permanente do servidor e da loja.** \n* Ao **realizar uma compra**, o cliente declara estar ciente e de acordo com todos os termos aqui descritos.",
+            "campo2": "**Pagamentos**\n\n* Todos os pagamentos devem ser realizados **integralmente e antecipadamente**, antes do inicio de qualquer **processo de entrega.** \n* Apos a confirmacao do pagamento o pedido sera automaticamente inserido na fila de entrega. \n* Qualquer tentativa de chargeback, estorno indevido ou fraude resultara em **banimento permanente do servidor e da loja.**",
+            "campo3": "**Reembolsos**\n\n* Nao **realizamos reembolsos** apos o envio ou inicio do processo de entrega. \n* Reembolsos serao analisados **apenas em casos onde o erro seja comprovadamente exclusivo da loja.** \n* Em casos de desistencia, arrependimento ou mudanca de decisao apos o pagamento, **nao havera devolucao de valores.**",
+            "campo4": "**Entrega de Robux**\n\n* A entrega dos Robux e realizada exclusivamente via **Gamepass.** \n* Os Robux sao creditados na conta do cliente em um **prazo medio de 5 a 7 dias,** de forma automatica, conforme as **politicas do Roblox.** \n* O prazo de entrega pode sofrer variacoes e sera **informado no momento da compra.**"
+        }
+    }
+}
